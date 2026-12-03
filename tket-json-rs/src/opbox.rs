@@ -150,9 +150,9 @@ pub enum OpBox {
         qubit_indices: Vec<(Qubit, u32)>,
         /// The phase polynomial definition.
         /// Represented by a map from bitstring to expression of coefficient.
-        phase_polynomial: Vec<Vec<(Bitstring, String)>>,
-        /// The additional linear transformation.
-        linear_transformation: Matrix,
+        phase_polynomial: Vec<(Bitstring, String)>,
+        /// The additional linear transformation, as a boolean matrix.
+        linear_transformation: Vec<Vec<bool>>,
     },
     /// A user-defined assertion specified by a list of Pauli stabilisers.
     StabiliserAssertionBox {

@@ -11,6 +11,7 @@ const DIAGONAL: &str = include_str!("data/circuit/diagonal-box.json");
 const QASM: &str = include_str!("data/circuit/qasm.json");
 const WASM: &str = include_str!("data/circuit/wasm.json");
 const RNG: &str = include_str!("data/circuit/rng.json");
+const PHASE_POLY: &str = include_str!("data/circuit/phase-poly-box.json");
 
 /// Cleanup some fields in the JSON so that we can compare them.
 fn normalize_json(json: &mut Value) {
@@ -39,6 +40,7 @@ fn normalize_json(json: &mut Value) {
 #[case::qasm_box(QASM, 4)]
 #[case::wasm_box(WASM, 1)]
 #[case::rng(RNG, 8)]
+#[case::phase_poly_box(PHASE_POLY, 1)]
 fn roundtrip(#[case] json: &str, #[case] num_commands: usize) {
     let mut initial_json: Value = serde_json::from_str(json).unwrap();
     normalize_json(&mut initial_json);

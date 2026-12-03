@@ -1,0 +1,166 @@
+{
+    "bits": [],
+    "commands": [
+        {
+            "args": [
+                [
+                    "q",
+                    [
+                        0
+                    ]
+                ],
+                [
+                    "q",
+                    [
+                        1
+                    ]
+                ],
+                [
+                    "q",
+                    [
+                        2
+                    ]
+                ]
+            ],
+            "op": {
+                "box": {
+                    "id": "9d2b58e5-44e1-4361-bef6-b88d55966528",
+                    "linear_transformation": [
+                        [
+                            true,
+                            false,
+                            false
+                        ],
+                        [
+                            false,
+                            true,
+                            false
+                        ],
+                        [
+                            true,
+                            true,
+                            true
+                        ]
+                    ],
+                    "n_qubits": 3,
+                    "phase_polynomial": [
+                        [
+                            [
+                                true,
+                                true,
+                                false
+                            ],
+                            "0.25"
+                        ],
+                        [
+                            [
+                                true,
+                                true,
+                                true
+                            ],
+                            "0.5"
+                        ]
+                    ],
+                    "qubit_indices": [
+                        [
+                            [
+                                "q",
+                                [
+                                    0
+                                ]
+                            ],
+                            0
+                        ],
+                        [
+                            [
+                                "q",
+                                [
+                                    1
+                                ]
+                            ],
+                            1
+                        ],
+                        [
+                            [
+                                "q",
+                                [
+                                    2
+                                ]
+                            ],
+                            2
+                        ]
+                    ],
+                    "type": "PhasePolyBox"
+                },
+                "type": "PhasePolyBox"
+            }
+        }
+    ],
+    "created_qubits": [],
+    "discarded_qubits": [],
+    "implicit_permutation": [
+        [
+            [
+                "q",
+                [
+                    0
+                ]
+            ],
+            [
+                "q",
+                [
+                    0
+                ]
+            ]
+        ],
+        [
+            [
+                "q",
+                [
+                    1
+                ]
+            ],
+            [
+                "q",
+                [
+                    1
+                ]
+            ]
+        ],
+        [
+            [
+                "q",
+                [
+                    2
+                ]
+            ],
+            [
+                "q",
+                [
+                    2
+                ]
+            ]
+        ]
+    ],
+    "phase": "0.0",
+    "qubits": [
+        [
+            "q",
+            [
+                0
+            ]
+        ],
+        [
+            "q",
+            [
+                1
+            ]
+        ],
+        [
+            "q",
+            [
+                2
+            ]
+        ]
+    ]
+}
